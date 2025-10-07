@@ -20,5 +20,5 @@ The goal is to explore critical question: Would these changes encourage more cli
 
 ## Contributors
 - Yue Zhou  
-- Gaby
+- Gaby Velasquez
 
